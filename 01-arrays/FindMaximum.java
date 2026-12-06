@@ -5,7 +5,7 @@ public static void main(String[] args) {
     // int add = 0;
 
     
-    int arr [] = {-800,-3,-63,-FindMaximum2,-74,-4};
+    int arr [] = {-800,-3,-63,-2,-74,-4};
     int max = arr[0];
 
     // for(int i=0; i<arr.length; i++)
